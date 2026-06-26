@@ -1,0 +1,18 @@
+# Xcode
+#
+# User settings
+xcuserdata/
+*.xcuserstate
+
+# DerivedData and Build artifacts
+DerivedData/
+build/
+Products/
+
+# Packages
+.swiftpm/
+.build/
+
+# OS generated files
+.DS_Store
+
